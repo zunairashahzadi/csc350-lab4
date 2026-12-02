@@ -1,0 +1,17 @@
+order_id,product,category,city,qty,price
+101,Notebook,Stationery,Narowal,10,120
+102,Pen,Stationery,Lahore,25,30
+103,Headphones,Electronics,Lahore,2,2500
+104,Charger,Electronics,Sialkot,4,900
+105,Notebook,Stationery,Lahore,8,120
+106,Mouse,Electronics,Narowal,3,1200
+107,Bag,Accessories,Sialkot,1,3500
+108,Pen,Stationery,Narowal,40,30
+109,Bottle,Accessories,Lahore,6,450
+110,Charger,Electronics,Lahore,5,900
+111,Notebook,Stationery,Sialkot,15,120
+112,Headphones,Electronics,Narowal,1,2500
+113,Bag,Accessories,Lahore,2,3500
+114,Mouse,Electronics,Sialkot,2,1200
+115,Bottle,Accessories,Narowal,4,450
+116,Pen,Stationery,Sialkot,30,30
